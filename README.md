@@ -36,6 +36,7 @@ I’m a full stack developer from Lima, Peru, who enjoys shaping ideas into usef
 
 A guitar learning and lesson-building application, developed with Angular.
 
+[Explore the live lab →](https://carlosvmpe.github.io/RiffCat/) ·
 [View repository →](https://github.com/CarlosVMPE/RiffCat)
 
 </td>
